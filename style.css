@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.65;
+  color: #1f2937;
+  background-color: #f3f4f6;
+  padding: 32px 16px;
+  direction: ltr;
+}
+
+.container, main, body > div {
+  max-width: 860px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+h1 + p, h1 + h2, .subtitle {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 18px;
+}
+
+blockquote, .bio {
+  background-color: #f8fafc;
+  border-left: 4px solid #2563eb;
+  padding: 14px 18px;
+  margin: 16px 0 24px 0;
+  color: #374151;
+  font-style: italic;
+  border-radius: 0 8px 8px 0;
+}
+
+img {
+  display: block;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #e5e7eb;
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+img + p, figcaption, .caption {
+  font-size: 0.88rem;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111827;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 6px;
+  margin-top: 28px;
+  margin-bottom: 14px;
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 24px;
+  margin-bottom: 24px;
+}
+
+li {
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+th, td {
+  border: 1px solid #d1d5db;
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+tr:nth-child(even) td {
+  background-color: #f9fafb;
+}
+
+@media (max-width: 600px) {
+  .container, main, body > div {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  th, td {
+    padding: 9px 10px;
+    font-size: 0.88rem;
+  }
+}
